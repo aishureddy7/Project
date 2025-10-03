@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flappy Bird Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div style="text-align:center; margin: 10px;">
+        <button id="start-button">Start Game</button>
+    </div>
+
+    <div id="game-container">
+        <!-- Parallax background layers -->
+        <div class="bg-layer" id="bg1"></div>
+        <div class="bg-layer" id="bg2"></div>
+
+        <!-- Clouds -->
+        <div class="cloud" style="top:50px; left:100px;"></div>
+        <div class="cloud" style="top:120px; left:300px;"></div>
+
+        <!-- Bird animated -->
+        <img id="bird" src="flappy-bird-bird-11549936945ijemgm9pvp.png" style="width:40px;height:40px;">
+
+
+        <!-- Pipes -->
+        <img class="pipe bottom" src="flappy-bird-pipe-transparent-11549930651hqzkrjyfcl.png" style="height:200px; top:0; left:400px;">
+        <img class="pipe top" src="Fantasy-Pipe-Flappy-Bird-Game-World-PNG.png" style="height:200px; top:400px; left:600px;">
+    </div>
+
+    <!-- Game Over overlay -->
+    <div id="game-over-overlay">
+        <h1>Game Over!</h1>
+        <p id="final-score"></p>
+        <button id="restart-btn">Start Again</button>
+        <button id="quit-btn">Quit</button>
+    </div>
+
+    <audio id="jump-sound" src="jump.wav"></audio>
+    <audio id="hit-sound" src="hit.wav"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
